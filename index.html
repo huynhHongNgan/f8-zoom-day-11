@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Justice Law Firm</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet" />
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="header">
+            <input type="checkbox" id="mobile-nav-toggle" class="menu-toggle-input" hidden />
+            <div class="container">
+                <div class="header-top">
+                    <label for="mobile-nav-toggle" class="toggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </label>
+                    <div class="logo-wrapper">
+                        <a href="#" class="logo">
+                            <img src="./img/logo.png" alt="Justice Law Firm Logo" />
+                        </a>
+                    </div>
+                    <nav class="navigation">
+                        <ul class="list">
+                            <li class="item">
+                                <a href="#" class="link active">
+                                    Home
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </a>
+                            </li>
+                            <li class="item">
+                                <a href="#" class="link dropdown-link">
+                                    About
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </a>
+                            </li>
+                            <li class="item">
+                                <a href="#" class="link dropdown-link">
+                                    Practice Areas
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </a>
+                            </li>
+                            <li class="item">
+                                <a href="#" class="link">Attorneys</a>
+                            </li>
+                            <li class="item">
+                                <a href="#" class="link dropdown-link">
+                                    Page
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="header-cta">
+                        <span class="header-cta-text">Call : </span>
+                        <a href="tel:000123456789" class="header-cta-phone">(000) 123 456 789</a>
+                    </div>
+                </div>
+            </div>
+            <aside class="mobile-nav">
+                <label for="mobile-nav-toggle" class="mobile-nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </label>
+                <a href="#" class="logo-mobile logo">
+                    <img src="./img/logo.png" alt="Justice Law Firm Logo" />
+                </a>
+                <nav class="mobile-nav-menu">
+                    <ul class="list">
+                        <li class="item">
+                            <a href="#" class="link active">
+                                Home
+                                <i class="fa-solid fa-angle-down"></i>
+                            </a>
+                        </li>
+                        <li class="item">
+                            <a href="#" class="link dropdown-link">
+                                About
+                                <i class="fa-solid fa-angle-down"></i>
+                            </a>
+                        </li>
+                        <li class="item">
+                            <a href="#" class="link dropdown-link">
+                                Practice Areas
+                                <i class="fa-solid fa-angle-down"></i>
+                            </a>
+                        </li>
+                        <li class="item">
+                            <a href="#" class="link">Attorneys</a>
+                        </li>
+                        <li class="item">
+                            <a href="#" class="link dropdown-link">
+                                Page
+                                <i class="fa-solid fa-angle-down"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+            <label for="mobile-nav-toggle" class="mobile-overlay"></label>
+            <section class="top-section">
+                <div class="container">
+                    <div class="feature-content">
+                        <div class="col-left col-md-12">
+                            <div class="top-content">
+                                <p class="tagline">
+                                    #1 Law Firm in New York
+                                </p>
+                                <h1 class="top-title">
+                                    Where People Meets Personalized Support.
+                                </h1>
+                                <p class="top-description">
+                                    Where every injury is personal. We are a
+                                    different kind of law firm. Let our
+                                    small, passionate group of trial lawyers
+                                    fight for your rights!
+                                </p>
+                                <a href="#" class="btn btn-cta">Get a Consultations</a>
+                            </div>
+                        </div>
+                        <div class="col-right col-md-12">
+                            <div class="top-media-container">
+                                <div class="top-media">
+                                    <div class="top-image-wrapper">
+                                        <div class="top-decoration top-decoration--yellow"></div>
+                                        <div class="top-decoration top-decoration--brush">
+                                            <img src="./img/img-decoration.png" alt="Brush Stroke Decoration" />
+                                        </div>
+                                        <img src="./img/img-hero-banner-1.png" alt="Lawyers in a consultation meeting"
+                                            class="top-image" />
+                                    </div>
+                                    <div class="video-play">
+                                        <div class="video-play-text">
+                                            <img src="./img/text-around.png" alt="Watch Our Video" />
+                                        </div>
+                                        <a href="#" class="video-play-button" aria-label="Play Video">
+                                            <img src="./img/play.png" alt="Play Icon" />
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </header>
+        <main>
+            <section class="about">
+                <div class="container">
+                    <div class="feature-content row-about">
+                        <div class="col-left col-md-12">
+                            <div class="about-media">
+                                <img src="./img/banner-about.png" alt="A lawyer reviewing documents in his office"
+                                    class="about-img" />
+                                <div class="about-decoration decoration--yellow"></div>
+                                <div class="about-decoration about-decoration--brush">
+                                    <img src="./img/yellow.png" alt="Brush stroke decoration" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-right">
+                            <div class="about-content">
+                                <p class="about-tagline">#About Us</p>
+                                <h2 class="about-heading">
+                                    Get the Guidance, Support, and Counsel
+                                </h2>
+                                <p class="about-desc">
+                                    Every year hundreds of clients choose
+                                    our firm because of our dedication to
+                                    advocating for our clients before,
+                                    during and after closing.
+                                </p>
+                                <div class="about-stats">
+                                    <div class="about-item">
+                                        <p class="about-number">
+                                            1782
+                                        </p>
+                                        <p class="about-label">
+                                            Law Cases
+                                        </p>
+                                    </div>
+                                    <div class="about-item">
+                                        <p class="about-number">
+                                            10+
+                                        </p>
+                                        <p class="about-label">
+                                            Lawyer
+                                        </p>
+                                    </div>
+                                    <div class="about-item">
+                                        <p class="about-number">
+                                            98%
+                                        </p>
+                                        <p class="about-label">
+                                            Happy Clients
+                                        </p>
+                                    </div>
+                                </div>
+                                <a href="#" class="btn">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="services">
+                <div class="container">
+                    <div class="services-header">
+                        <p class="section-tagline">#Services</p>
+                        <h2 class="section-heading">Our Practice Areas</h2>
+                        <p class="section-desc">
+                            Our Law Office provides a professional
+                            experience for all of our clients, helping them
+                            navigate their legal rights.
+                        </p>
+                    </div>
+                    <div class="row gy-3">
+                        <a href="#" class="col-4 service-item col-md-6 col-sm-12">
+                            <img src="./img/item-service-1.png" alt="Personal Injury Law" class="service-item-image" />
+                            <div class="service-item-label">
+                                <h3>Personal Injury Law</h3>
+                            </div>
+                        </a>
+                        <a href="#" class="col-4 service-item col-md-6 col-sm-12">
+                            <img src="./img/item-service-2.png" alt="Employment Law" class="service-item-image" />
+                            <div class="service-item-label">
+                                <h3>Employment Law</h3>
+                            </div>
+                        </a>
+                        <a href="#" class="col-4 service-item col-md-6 col-sm-12">
+                            <img src="./img/item-service-3.png" alt="Immigration Law" class="service-item-image" />
+                            <div class="service-item-label">
+                                <h3>Immigration Law</h3>
+                            </div>
+                        </a>
+                        <a href="#" class="col-4 service-item col-md-6 col-sm-12">
+                            <img src="./img/item-service-1.png" alt="Family Law" class="service-item-image" />
+                            <div class="service-item-label">
+                                <h3>Family Law</h3>
+                            </div>
+                        </a>
+                        <a href="#" class="col-4 service-item col-md-6 col-sm-12">
+                            <img src="./img/item-service-2.png" alt="Divorce Law" class="service-item-image" />
+                            <div class="service-item-label">
+                                <h3>Divorce Law</h3>
+                            </div>
+                        </a>
+                        <a href="#" class="col-4 service-item col-md-6 col-sm-12">
+                            <img src="./img/item-service-3.png" alt="Property Law" class="service-item-image" />
+                            <div class="service-item-label">
+                                <h3>Property Law</h3>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="services-btn-cta">
+                        <a href="#" class="btn">View All</a>
+                    </div>
+                </div>
+            </section>
+            <section class="features">
+                <div class="container">
+                    <div class="feature-content">
+                        <div class="col-left col-md-12">
+                            <div class="features-media">
+                                <img src="./img/features-1.jpg" alt="A lawyer working on a laptop"
+                                    class="features-image" />
+                                <div class="features-decoration features-decoration--orange-rect"></div>
+                                <div class="features-decoration features-decoration--orange-brush">
+                                    <img src="./img/orange.png" alt="Decoration" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-right col-md-12">
+                            <div class="features-content">
+                                <p class="section-tagline">#Features</p>
+                                <h2 class="section-heading">
+                                    A Heritage of Legal Talent in the US
+                                </h2>
+                                <p class="section-desc">
+                                    When you are seeking the services of a
+                                    nationally recognized law firm, you have
+                                    every right to expect an extra measure
+                                    of expertise.
+                                </p>
+                                <ul class="features-list">
+                                    <li class="features-list-item">
+                                        Fast and Responsive
+                                    </li>
+                                    <li class="features-list-item">
+                                        Top Notch Communication
+                                    </li>
+                                    <li class="features-list-item">
+                                        Emotional Intelligence
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="features features-reversed">
+                <div class="container">
+                    <div class="feature-content">
+                        <div class="col-right col-md-12">
+                            <div class="features-content">
+                                <p class="section-tagline">#Features</p>
+                                <h2 class="section-heading">
+                                    Exceptional Scope and Diverse Practices
+                                </h2>
+                                <p class="section-desc">
+                                    Our attorneys provide clients with
+                                    extensive knowledge and experience in
+                                    each specialized area of practice we
+                                    offer. We are providing the best.
+                                </p>
+                                <a href="#" class="btn features-cta">Our Services</a>
+                            </div>
+                        </div>
+                        <div class="col-left col-md-12">
+                            <div class="features-media">
+                                <img src="./img/features-2.jpg" alt="A person working on a laptop at home"
+                                    class="features-image" />
+                                <div class="features-decoration decoration-green"></div>
+                                <div class="features-decoration decoration-green-brush">
+                                    <img src="./img/green.png" alt="Decoration" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="team">
+                <div class="container">
+                    <div class="team-top">
+                        <p class="section-tagline">#Team</p>
+                        <h2 class="section-heading">Meet With Lawyers</h2>
+                        <p class="section-desc">
+                            Our team of experienced team more than $150
+                            Million in Settlements and Judgments for Our
+                            Clients
+                        </p>
+                    </div>
+                    <div class="row gy-3" style="margin-top: 70px">
+                        <div class="col-4 team-item col-md-6 col-sm-12">
+                            <a href="#" class="team-item-link">
+                                <div class="team-item-media">
+                                    <img src="./img/david-warner.jpg" alt="David Warner" class="team-item-image" />
+                                    <div class="team-item-overlay">
+                                        <span class="btn">View Profile</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="team-item-info">
+                                <h3 class="item-name">
+                                    David Warner
+                                </h3>
+                                <p class="item-title">
+                                    Attorney at Law
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-4 team-item col-md-6 col-sm-12">
+                            <a href="#" class="team-item-link">
+                                <div class="team-item-media">
+                                    <img src="./img/aeron-finch.jpg" alt="Aaron Finch" class="team-item-image" />
+                                    <div class="team-item-overlay">
+                                        <span class="btn">View Profile</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="team-item-info">
+                                <h3 class="item-name">Aaron Finch</h3>
+                                <p class="item-title">
+                                    Founding President
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-4 team-item col-md-6 col-sm-12">
+                            <a href="#" class="team-item-link">
+                                <div class="team-item-media">
+                                    <img src="./img/jamie-watts.jpg" alt="Jamie Watts" class="team-item-image" />
+                                    <div class="team-item-overlay">
+                                        <span class="btn">View Profile</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="team-item-info">
+                                <h3 class="item-name">Jamie Watts</h3>
+                                <p class="item-title">Partner</p>
+                            </div>
+                        </div>
+                        <div class="col-4 team-item col-md-6 col-sm-12">
+                            <a href="#" class="team-item-link">
+                                <div class="team-item-media">
+                                    <img src="./img/ellyse-perry.jpg" alt="Ellyse Perry" class="team-item-image" />
+                                    <div class="team-item-overlay">
+                                        <span class="btn">View Profile</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="team-item-info">
+                                <h3 class="item-name">
+                                    Ellyse Perry
+                                </h3>
+                                <p class="item-title">
+                                    Associate Attorney
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-4 team-item col-md-6 col-sm-12">
+                            <a href="#" class="team-item-link">
+                                <div class="team-item-media">
+                                    <img src="./img/meg-lanning.jpg" alt="Meg Lanning" class="team-item-image" />
+                                    <div class="team-item-overlay">
+                                        <span class="btn">View Profile</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="team-item-info">
+                                <h3 class="item-name">Meg Lanning</h3>
+                                <p class="item-title">
+                                    Senior Partner
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-4 team-item col-md-6 col-sm-12">
+                            <a href="#" class="team-item-link">
+                                <div class="team-item-media">
+                                    <img src="./img/peter-siddle.jpg" alt="Peter Siddle" class="team-item-image" />
+                                    <div class="team-item-overlay">
+                                        <span class="btn">View Profile</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="team-item-info">
+                                <h3 class="item-name">
+                                    Peter Siddle
+                                </h3>
+                                <p class="item-title">Of Counsel</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-cta">
+                        <a href="#" class="btn">All Attorney</a>
+                    </div>
+                </div>
+            </section>
+            <section class="awards">
+                <div class="container">
+                    <div class="awards-top">
+                        <p class="section-tagline">#Awards</p>
+                        <h2 class="section-heading">Our Honors & Awards</h2>
+                    </div>
+                    <div class="row row-award g-3">
+                        <div class="col-3 col-md-6 col-sm-12">
+                            <div class="award-item">
+                                <img src="./img/award-1.png" alt="Social Justice Award" />
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-6 col-sm-12">
+                            <div class="award-item">
+                                <img src="./img/award-2.png" alt="Center for Public Justice" />
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-6 col-sm-12">
+                            <div class="award-item">
+                                <img src="./img/award-3.png" alt="Juvenile Justice Without Borders"/>
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-6 col-sm-12">
+                            <div class="award-item">
+                                <img src="./img/award-4.png" alt="Department of Justice" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="testimonials">
+                <div class="container">
+                    <div class="testimonials-top">
+                        <div class="testimonials-top-content">
+                            <p class="section-tagline">#Testimonial</p>
+                            <h2 class="section-heading">
+                                What Our Clients Say About Us
+                            </h2>
+                        </div>
+                        <div class="testimonials-nav">
+                            <a href="#" class="testimonial-nav-btn" aria-label="Previous testimonial">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </a>
+                            <a href="#" class="testimonial-nav-btn" aria-label="Next testimonial">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="slider">
+                        <div class="row g-custom-30">
+                            <div class="col-4 col-md-6 col-sm-12">
+                                <div class="testimonial-item">
+                                    <div class="testimonial-item-info">
+                                        <img src="./img/author-1.png" alt="Tim Southee"
+                                            class="item-avatar" />
+                                        <blockquote class="testimonial-item-quote">
+                                            “I am very satisfied with this
+                                            Law Office. Very professional,
+                                            quick responses to calls, humble
+                                            and understanding. Marty has
+                                            done a lot of work for me and
+                                            helped my friends and myself
+                                            work through some sticky issues.
+                                            His staff is professional and
+                                            hard working! I recommend anyone
+                                            who needs a lawyer to Marty
+                                            Meason and his team.”
+                                        </blockquote>
+                                        <div class="item-icon">
+                                            <i class="fa-solid fa-quote-left"></i>
+                                        </div>
+                                        <div class="testimonial-author">
+                                            <h4 class="testimonial-name">
+                                                Tim Southee
+                                            </h4>
+                                            <p class="testimonial-title">
+                                                UI/UX Designer
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4 col-md-6 col-sm-12">
+                                <div class="testimonial-item">
+                                    <div class="testimonial-item-info">
+                                        <img src="./img/author-1.png" alt="Trent Boult"
+                                            class="item-avatar" />
+                                        <blockquote class="testimonial-item-quote">
+                                            “I am very satisfied with this
+                                            Law Office. Very professional,
+                                            quick responses to calls, humble
+                                            and understanding. Marty has
+                                            done a lot of work for me and
+                                            helped my friends and myself
+                                            work through some sticky issues.
+                                            His staff is professional and
+                                            hard working! I recommend anyone
+                                            who needs a lawyer to Marty
+                                            Meason and his team.”
+                                        </blockquote>
+                                        <div class="item-icon">
+                                            <i class="fa-solid fa-quote-left"></i>
+                                        </div>
+                                        <div class="testimonial-author">
+                                            <h4 class="testimonial-name">
+                                                Trent Boult
+                                            </h4>
+                                            <p class="testimonial-title">
+                                                UI/UX Designer
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4 col-md-6 col-sm-12">
+                                <div class="testimonial-item">
+                                    <div class="testimonial-item-info">
+                                        <img src="./img/author-1.png" alt="Matt Henry"
+                                            class="item-avatar" />
+                                        <blockquote class="testimonial-item-quote">
+                                            “I am very satisfied with this
+                                            Law Office. Very professional,
+                                            quick responses to calls, humble
+                                            and understanding. Marty has
+                                            done a lot of work for me and
+                                            helped my friends and myself
+                                            work through some sticky issues.
+                                            His staff is professional and
+                                            hard working! I recommend anyone
+                                            who needs a lawyer to Marty
+                                            Meason and his team.”
+                                        </blockquote>
+                                        <div class="item-icon">
+                                            <i class="fa-solid fa-quote-left"></i>
+                                        </div>
+                                        <div class="testimonial-author">
+                                            <h4 class="testimonial-name">
+                                                Matt Henry
+                                            </h4>
+                                            <p class="testimonial-title">
+                                                UI/UX Designer
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonials-dots">
+                        <a href="#" class="testimonials-dot testimonials-dot--active" aria-label="Go to slide 1">
+                            <i class="fa-solid fa-circle"></i>
+                        </a>
+                        <a href="#" class="testimonials-dot" aria-label="Go to slide 2">
+                            <i class="fa-solid fa-circle"></i>
+                        </a>
+                        <a href="#" class="testimonials-dot" aria-label="Go to slide 3">
+                            <i class="fa-solid fa-circle"></i>
+                        </a>
+                        <a href="#" class="testimonials-dot" aria-label="Go to slide 4">
+                            <i class="fa-solid fa-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="faq">
+                <div class="container">
+                    <div class="faq-header">
+                        <p class="section-tagline">#FAQ</p>
+                        <h2 class="section-heading">
+                            Frequently Asked Questions
+                        </h2>
+                    </div>
+                    <div class="faq-tabs">
+                        <ul class="faq-tabs-list">
+                            <li class="faq-tabs-item">
+                                <a href="#" class="faq-tabs-link faq-tabs-active">General Question</a>
+                            </li>
+                            <li class="faq-tabs-item">
+                                <a href="#" class="faq-tabs-link">Other Question</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="faq-accordion">
+                        <div class="accordion-item accordion-item--open">
+                            <div class="accordion-item--info">
+                                <div class="accordion-item-header">
+                                    <h3 class="accordion-item-question">
+                                        Why should I hire an attorney?
+                                    </h3>
+                                    <button class="accordion-item-toggle" aria-expanded="true"
+                                        aria-controls="faq-answer-1">
+                                        <i class="fa-solid fa-chevron-up"></i>
+                                    </button>
+                                </div>
+                                <div id="faq-answer-1" class="accordion-item-body">
+                                    <p class="accordion-item-answer">
+                                        When you are faced with a personal
+                                        injury, the physical and emotional
+                                        burden should not be taken for
+                                        granted. Hiring an attorney not only
+                                        provides trusted legal guidance but
+                                        someone to stand in your corner when
+                                        you need it most. Insurance
+                                        companies are seeking their best
+                                        interest and not your own, so it’s
+                                        always a good idea to seek counsel.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-item--info">
+                                <div class="accordion-item-header">
+                                    <h3 class="accordion-item-question">
+                                        I am still hurting. What do I do
+                                        next?
+                                    </h3>
+                                    <button class="accordion-item-toggle" aria-expanded="false"
+                                        aria-controls="faq-answer-2">
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-item--info">
+                                <div class="accordion-item-header">
+                                    <h3 class="accordion-item-question">
+                                        How will I pay for my medical bills?
+                                    </h3>
+                                    <button class="accordion-item-toggle" aria-expanded="false"
+                                        aria-controls="faq-answer-3">
+                                        <i class="fa-solid fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="blog">
+                <div class="container">
+                    <div class="blog-header">
+                        <div class="blog-header-content">
+                            <p class="section-tagline">#Blog</p>
+                            <h2 class="section-heading">
+                                Latest Story & News
+                            </h2>
+                            <p class="section-desc">
+                                We're always adding new content to help
+                                better inform our clients on issues
+                                impacting their lives.
+                            </p>
+                        </div>
+                        <div class="blog-header-cta">
+                            <a href="#" class="btn">Browse All</a>
+                        </div>
+                    </div>
+                    <div class="row g-custom-30">
+                        <div class="col-4 blog-post col-md-6 col-sm-12">
+                            <a href="#" class="blog-post-media-link">
+                                <img src="./img/post-1.jpg" alt="Description of blog post 1" class="blog-post-image" />
+                            </a>
+                            <div class="blog-post-body">
+                                <div class="blog-post-author">
+                                    <img src="./img/author-4.jpg" alt="Mitchell Starc"
+                                        class="blog-post-author-avatar" />
+                                    <div class="blog-post-author-info">
+                                        <span class="blog-post-author-name">Mitchell Starc</span>
+                                        <span class="blog-post-author-title">Attorney at Law</span>
+                                    </div>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="#">5 Key Rules of Law in Our Society
+                                        Must Know in 2022</a>
+                                </h3>
+                                <a href="#" class="blog-post-learn-more">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="col-4 blog-post col-md-6 col-sm-12">
+                            <a href="#" class="blog-post-media-link">
+                                <img src="./img/post-2.jpg" alt="Description of blog post 2" class="blog-post-image" />
+                            </a>
+                            <div class="blog-post-body">
+                                <div class="blog-post-author">
+                                    <img src="./img/author-4.jpg" alt="Mitchell Starc"
+                                        class="blog-post-author-avatar" />
+                                    <div class="blog-post-author-info">
+                                        <span class="blog-post-author-name">Mitchell Starc</span>
+                                        <span class="blog-post-author-title">Attorney at Law</span>
+                                    </div>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="#">5 Key Rules of Law in Our Society
+                                        Must Know in 2022</a>
+                                </h3>
+                                <a href="#" class="blog-post-learn-more">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="col-4 blog-post col-md-6 col-sm-12">
+                            <a href="#" class="blog-post-media-link">
+                                <img src="./img/post-3.jpg" alt="Description of blog post 3" class="blog-post-image" />
+                            </a>
+                            <div class="blog-post-body">
+                                <div class="blog-post-author">
+                                    <img src="./img/author-4.jpg" alt="Mitchell Starc"
+                                        class="blog-post-author-avatar" />
+                                    <div class="blog-post-author-info">
+                                        <span class="blog-post-author-name">Mitchell Starc</span>
+                                        <span class="blog-post-author-title">Attorney at Law</span>
+                                    </div>
+                                </div>
+                                <h3 class="blog-post-title">
+                                    <a href="#">5 Key Rules of Law in Our Society
+                                        Must Know in 2022</a>
+                                </h3>
+                                <a href="#" class="blog-post-learn-more">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cta">
+                <div class="container">
+                    <div class="cta-content">
+                        <p class="section-tagline">#CTA</p>
+                        <h2 class="cta-heading">Dealing With a Issue?</h2>
+                        <p class="cta-desc">
+                            Where every injury is personal. We are a
+                            different kind of law firm. Let our small,
+                            passionate group of trial lawyers fight for your
+                            rights!
+                        </p>
+                        <a href="#" class="btn">Get a Consultations</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="row gap-70">
+                    <div class="col-2 col-lg-3 col-md-6 col-sm-12">
+                        <div class="footer-col">
+                            <h3 class="footer-heading">Justice</h3>
+                            <ul class="footer-list">
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Privacy Policy</a>
+                                </li>
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Terms & Conditions</a>
+                                </li>
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Cookie Preferences</a>
+                                </li>
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Attorneys</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-2 col-lg-3 col-md-6 col-sm-12">
+                        <div class="footer-col">
+                            <h3 class="footer-heading">Pages</h3>
+                            <ul class="footer-list">
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Home</a>
+                                </li>
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">About</a>
+                                </li>
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Practice Areas</a>
+                                </li>
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">Attorneys</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-3 col-lg-3 col-md-6 col-sm-12">
+                        <div class="footer-col">
+                            <h3 class="footer-heading">Justice</h3>
+                            <ul class="footer-list footer-list--contact">
+                                <li class="footer-item">
+                                    <a href="#" class="footer-link">
+                                        50 Harrison Street, PH Suite 445
+                                        Hoboken, NJ 07030 (000) 123-4567
+                                        yourlawfirm22@gmail.com
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-5 col-lg-3 col-md-6 col-sm-12">
+                        <div class="footer-col footer-col--map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.7885373699582!2d106.71472707593308!3d10.827488489324386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752886b3cf75d3%3A0x4ad777cb52ad9fd9!2zxJAuIEtoYSBW4bqhbiBDw6JuLzEyNCBRdeG6rW4sIFBoxrDhu51uZywgVGjhu6cgxJDhu6ljLCBI4buTIENow60gTWluaCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1754723619273!5m2!1svi!2s"
+                                width="100%" height="268" style="border: 0" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="line"></div>
+                <div class="footer-bottom">
+                    <div class="footer-bottom-left">
+                        <a href="#" class="logo">
+                            <img src="./img/logo-footer.png" alt="Justice Law Firm Logo" />
+                        </a>
+                        <p class="copyright-text">
+                            Copyright © 2022 UI HUT All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="bottom-right">
+                        <div class="socials">
+                            <a href="#" class="footer-social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="footer-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="footer-social-link"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="footer-social-link"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
